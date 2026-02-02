@@ -1,0 +1,65 @@
+/* Global Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #0ebea1;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #1f2937;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: rgb(234, 239, 240);
+    text-decoration: none;
+}
+
+/* Home Section */
+.home {
+    text-align: center;
+    padding: 60px;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* Buttons */
+.btn {
+    background: #2563eb;
+    color: rgb(205, 209, 212);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+}
+
+/* Cards */
+.card {
+    background: rgb(110, 205, 226);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
